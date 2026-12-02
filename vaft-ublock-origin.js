@@ -1385,7 +1385,7 @@ twitch-videoad.js text/javascript
                 return m[1] + path;
             });
     }
-    // One captured poll, shaped so a tests/fixtures/*.json entry can be assembled from it.
+    // One captured poll, shaped so a tests/fixtures/<name>.json entry can be assembled from it.
     // leakedAdSegments is the honest end-to-end measure and matches what test-shipped.js asserts:
     // a non-live output segment whose URL is NOT in AdSegmentCache is media the player would
     // really fetch; one that IS cached gets BLANK_MP4 from the fetch hook, so it is not a leak.
@@ -4111,7 +4111,7 @@ twitch-videoad.js text/javascript
             onContentLoaded();
         });
     }
-    // Assemble the captured polls into the shape tests/fixtures/*.json uses. The `expect` values
+    // Assemble the captured polls into the shape tests/fixtures/<name>.json uses. The `expect` values
     // are what this run actually did, not what it should have done — review them before committing
     // a fixture, or a bug gets locked in as the expectation.
     window.tasCaptureFixture = () => {
